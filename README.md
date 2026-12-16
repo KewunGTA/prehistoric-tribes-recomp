@@ -51,3 +51,12 @@ Playable, but the full campaign has not been tested start to finish. Bug reports
 ## Legal
 
 This is a non-commercial preservation project. Prehistoric Tribes, its assets and any related trademarks belong to their respective owners. No original assets are distributed here.
+
+## Pictures
+
+<img width="516" height="700" alt="image" src="https://github.com/user-attachments/assets/9611efff-9d85-48c1-ab99-bf9a8990ea3a" />
+<img width="534" height="716" alt="image" src="https://github.com/user-attachments/assets/cf2f0964-85e6-4e92-ba8b-3496da21cc61" />
+<img width="529" height="705" alt="image" src="https://github.com/user-attachments/assets/001f9ba9-1e38-4d8f-92aa-2cdda0cb3f04" />
+
+
+
